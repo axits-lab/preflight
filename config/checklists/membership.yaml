@@ -1,0 +1,40 @@
+# Health-Club / Organizational Memberships — gym / organization memberships.
+category: membership
+label: Membership
+formTitle: Memberships Pre-approval Checklist
+summary: >
+  A membership to an organization that is open to the public, with a published
+  membership fee that can be checked against the form.
+
+criteria:
+  - id: open-to-public
+    label: Open to the public
+    question: >
+      Is the organization open to the general public — not a private or
+      invitation-only club?
+    evidenceLabel: "Evidence: open to the public"
+    howToCheck: >
+      Look for public join/sign-up pages. Flag not-met only if membership is
+      explicitly invitation-only or restricted.
+
+  - id: published-fee
+    label: Published membership fee
+    question: >
+      Is the membership fee published on the website (monthly or yearly)?
+    evidenceLabel: "Evidence: published membership fee"
+    howToCheck: >
+      Find the pricing/join/membership page and note the amount and period
+      (per month vs per year). Some gyms gate pricing behind a location or
+      sign-up flow — if the price is not publicly visible, mark needs-review.
+
+feeCheck:
+  formField: Membership Fee
+  caps:
+    - >
+      Compare the published amount against the form's fee, matching the period
+      (yearly vs monthly). Note if the site only shows a different period.
+
+internalNote: >
+  Budget approval and Life-Plan alignment are INTERNAL. The tool checks that
+  the organization is public and that a membership fee is published, and
+  compares it against the stated fee.

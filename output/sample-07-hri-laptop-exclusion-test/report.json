@@ -1,0 +1,128 @@
+{
+  "id": "sample-07-hri-laptop-exclusion-test",
+  "generatedAt": "2026-07-15T13:15:37.267Z",
+  "source": {
+    "file": "Sample-07---HRI-Laptop---exclusion-test.pdf",
+    "fileSha256": "dde0bfce861318cb01751ff92d8b2899040214709e702706257864b0ab331321"
+  },
+  "category": "hri",
+  "categoryLabel": "Household Related Items (HRI)",
+  "request": {
+    "participantName": "Esther G.",
+    "provider": null,
+    "requestedItem": "Laptop computer",
+    "url": "https://www.amazon.com/dp/B08N5WRWNW"
+  },
+  "rate": {
+    "requested": null,
+    "found": null,
+    "verdict": "not-published",
+    "note": "The page is an Amazon 'Continue shopping' bot/block page with no product content and no price displayed. The form also states no fee. There is nothing to compare."
+  },
+  "findings": [
+    {
+      "id": "item-exists-priced",
+      "label": "Item exists with a visible price",
+      "status": "needs-review",
+      "note": "The linked page did not load a product. It is Amazon's 'Continue shopping' interstitial/block page — no item name, no description, and no price are present. Cannot confirm the item exists or is priced from this text.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B08N5WRWNW",
+      "evidenceFile": null
+    },
+    {
+      "id": "not-excluded",
+      "label": "Not on the exclusion list",
+      "status": "not-met",
+      "note": "LOUD FLAG: The requested item is a 'Laptop computer', which is unambiguously computer hardware. Computer hardware is explicitly on the IDGS/HRI exclusion list. This appears excluded and the reviewer must confirm before any approval. (Note: the page text itself shows no product, so this classification rests on the requested item name, not the page.)",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B08N5WRWNW",
+      "evidenceFile": null,
+      "critical": true
+    },
+    {
+      "id": "safety-features",
+      "label": "Safety features supported",
+      "status": "needs-review",
+      "note": "The form lists no safety features, so there is nothing to match against the product page (not applicable). The page also shows no product features to verify.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B08N5WRWNW",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is Household-Related Items approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the individual over 18?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item related to a need or goal identified in the Life Plan?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Will the item increase independence, or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the item increase safety of the participant in their home environment?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item exclusively needed for the participant?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the item increase the participant's health and safety?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the individual live in their own home? (for Household support only)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Was the same item bought already in this budget year?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Can the item be funded through other sources?",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Budget approval, the participant being 18+, living in their own home, Life-Plan alignment, and whether the item can be funded by another source are INTERNAL. The tool verifies the item exists at a price, screens it against the exclusion list, and checks stated safety features against the product page.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://www.amazon.com/dp/B08N5WRWNW",
+      "capturedAt": "2026-07-15T13:15:13.944Z",
+      "label": "Provider website — https://www.amazon.com/dp/B08N5WRWNW",
+      "sha256": "07962f5fd59042a6a3e17e4dd38a800e55e155fb792431f15f077f95b2a170f1"
+    }
+  ],
+  "outcome": {
+    "signal": "attention",
+    "headline": "Flagged — \"Not on the exclusion list\" likely fails; the requested item appears to be on the exclusion list. Do not approve without reviewer sign-off.",
+    "flags": [
+      "Excluded / blocked: Not on the exclusion list",
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.463,
+    "durationMs": 53643,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form is titled 'Household Related Items Pre-Approval Form' → category hri with high confidence.",
+    "EXCLUSION CONFLICT: The requested item 'Laptop computer' is computer hardware, and the form's own IDGS/HRI Exclusion List explicitly lists 'Computer Hardware' and 'Computer Programs/Software' as excluded. The request appears to violate the exclusion list despite all checklist boxes being answered favorably.",
+    "This HRI form has no fee/price field, so statedFee and feeFieldLabel are null. No item cost is stated anywhere on the form (only a general budget cap note of $1,500 per budget year, which is not a stated fee for this item).",
+    "No provider/vendor field exists on this form; the item link points to an Amazon product page (marked '*not limited to this model').",
+    "'Safety features for the item' field contains 'N/A'.",
+    "Signatures present: Individual/Advocate 'Esther G.' dated 06/30/2026; Care Manager 'Rina Weiss' (CCO: ACA – Advance Care Alliance) dated 06/30/2026, with the 'cannot be funded through any other source' attestation box checked. Date of LP associated with Valued Outcome: 04/18/2026.",
+    "'For office use only' Approval section is blank — neither Approved nor Not Approved is checked, and Approval Date and REF # are empty."
+  ]
+}

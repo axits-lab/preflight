@@ -1,0 +1,99 @@
+{
+  "id": "sample-04-membership-planet-fitness",
+  "generatedAt": "2026-07-15T13:13:27.832Z",
+  "source": {
+    "file": "Sample-04---Membership-Planet-Fitness.pdf",
+    "fileSha256": "636c0e94414850f3aa27bec69469feb9acbcd10105b8186cb0eada646b7983d4"
+  },
+  "category": "membership",
+  "categoryLabel": "Membership",
+  "request": {
+    "participantName": "Rivka S.",
+    "provider": "Planet Fitness",
+    "requestedItem": "Classic Gym Membership",
+    "url": "https://www.planetfitness.com/gyms"
+  },
+  "rate": {
+    "requested": "$15.00",
+    "found": null,
+    "verdict": "not-published",
+    "note": "The page returned a 500 server error with no content. No price is visible, so the form's stated $15.00 monthly fee cannot be compared."
+  },
+  "findings": [
+    {
+      "id": "open-to-public",
+      "label": "Open to the public",
+      "status": "needs-review",
+      "note": "The page is a 500 server error and contains no information about membership access, join pages, or any public/invitation-only status. Nothing on the page supports or contradicts this criterion.",
+      "quote": null,
+      "evidenceUrl": "https://www.planetfitness.com/gyms",
+      "evidenceFile": null
+    },
+    {
+      "id": "published-fee",
+      "label": "Published membership fee",
+      "status": "needs-review",
+      "note": "The page returned a server error and shows no pricing, membership, or join content. No fee amount or period is visible, so the published fee cannot be confirmed.",
+      "quote": null,
+      "evidenceUrl": "https://www.planetfitness.com/gyms",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is Health-club/Organizational Membership currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership provide opportunity for community inclusion?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership accommodate the individual's health and/or safety needs?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership increase independence or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the membership provided exclusively toward the benefit of the participant? (not family)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the organization open to the public and not a private/invitation-only club?",
+      "applicantAnswer": "yes"
+    }
+  ],
+  "internalNote": "Budget approval and Life-Plan alignment are INTERNAL. The tool checks that the organization is public and that a membership fee is published, and compares it against the stated fee.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://www.planetfitness.com/gyms/",
+      "capturedAt": "2026-07-15T13:13:13.493Z",
+      "label": "Provider website — Planet Fitness",
+      "sha256": "a51888dc77260e4769b40ffad022fd5a8e8cc3869ba53d6428bbd26b466d39b0"
+    }
+  ],
+  "outcome": {
+    "signal": "cannot-verify",
+    "headline": "Could not verify the key facts from the website — reviewer follow-up needed.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.5722,
+    "durationMs": 36205,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form is titled 'Health Club / Organizational Memberships Pre-approval Checklist', matching the membership category.",
+    "Billing field on the form reads 'Monthly'; the fee '$15.00' is captured verbatim from the 'Membership Fee (Amount)' field without the billing period appended.",
+    "All six checklist questions have the YES box checked.",
+    "Office-use-only Approval section is blank (neither Approved nor Not Approved checked); no Approval Date or REF # provided.",
+    "Additional form fields not in schema: Place of Publication = 'Planet Fitness website'; Valued outcome narrative present; Date of LP = 03/22/2026; Signature 'Rivka S.' dated 06/30/2026."
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "sample-05-membership-brooklyn-museum",
+  "generatedAt": "2026-07-15T13:14:02.839Z",
+  "source": {
+    "file": "Sample-05---Membership-Brooklyn-Museum.pdf",
+    "fileSha256": "fd3869bd6833022a964f8c811ffe9f6f319d9ce41aa8b8f9404d55103a4d86fc"
+  },
+  "category": "membership",
+  "categoryLabel": "Membership",
+  "request": {
+    "participantName": "Miriam T.",
+    "provider": "Brooklyn Museum",
+    "requestedItem": "Individual Membership",
+    "url": "https://www.brooklynmuseum.org/join"
+  },
+  "rate": {
+    "requested": "$80.00",
+    "found": null,
+    "verdict": "not-published",
+    "note": "The provider website could not be loaded (HTTP 404). No page text is available, so no published price could be compared against the form's stated fee of $80.00."
+  },
+  "findings": [
+    {
+      "id": "open-to-public",
+      "label": "Open to the public",
+      "status": "needs-review",
+      "note": "The provider website was unreachable (HTTP 404). No page text is available to confirm whether membership is open to the general public.",
+      "quote": null,
+      "evidenceUrl": "https://www.brooklynmuseum.org/join",
+      "evidenceFile": null
+    },
+    {
+      "id": "published-fee",
+      "label": "Published membership fee",
+      "status": "needs-review",
+      "note": "The provider website was unreachable (HTTP 404). No pricing/join page could be loaded, so the published membership fee and period cannot be verified.",
+      "quote": null,
+      "evidenceUrl": "https://www.brooklynmuseum.org/join",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is Health-club/Organizational Membership currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership provide opportunity for community inclusion?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership accommodate the individual's health and/or safety needs?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the membership increase independence or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the membership provided exclusively toward the benefit of the participant? (not family)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the organization open to the public and not a private/invitation-only club?",
+      "applicantAnswer": "yes"
+    }
+  ],
+  "internalNote": "Budget approval and Life-Plan alignment are INTERNAL. The tool checks that the organization is public and that a membership fee is published, and compares it against the stated fee.\n",
+  "evidence": [],
+  "outcome": {
+    "signal": "cannot-verify",
+    "headline": "The provider website could not be loaded — no website evidence gathered.",
+    "flags": [
+      "Rate not published on the site",
+      "Provider website was unreachable"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.3939,
+    "durationMs": 35006,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is \"Health Club / Organizational Memberships Pre-approval Checklist\" — maps to membership category.",
+    "Billing field states \"Yearly\"; the fee field itself (\"Membership Fee (Amount)\") reads \"$80.00\".",
+    "Place of Publication: \"Brooklyn Museum website\".",
+    "Valued outcome narrative: \"Miriam will engage in community and cultural activities through an individual museum membership open to the public.\"",
+    "Date of LP associated with Valued Outcome: 01/30/2026. Individual signature date: 06/30/2026.",
+    "\"For office use only\" Approval section is blank — neither Approved nor Not Approved is checked; Date and REF # are empty."
+  ]
+}

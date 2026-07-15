@@ -1,0 +1,36 @@
+# Coaching (for Parents/Spouse) — educational courses; adults 18+; capped rates.
+category: coaching
+label: Coaching
+formTitle: Coaching Pre-approval Checklist
+summary: >
+  A genuine educational / coaching course (parenting, skills, etc.) with
+  published fees within the program's per-class and annual caps.
+
+criteria:
+  - id: published-fees
+    label: Published fees
+    question: Does the website publicly display a price for this course/class?
+    evidenceLabel: "Evidence: published fees"
+    howToCheck: Find a course price, tuition, or registration fee.
+
+  - id: educational-opportunity
+    label: Genuine educational opportunity
+    question: >
+      Is the content a genuine educational or coaching opportunity (a course,
+      class, or workshop) rather than lodging, travel, or a social outing?
+    evidenceLabel: "Evidence: educational content"
+    howToCheck: >
+      Confirm a curriculum, learning outcomes, or instructor-led sessions.
+      Lodging/travel packages are excluded.
+
+feeCheck:
+  formField: Fee per Course
+  caps:
+    - Fee sanity-check — at most $55 per group class.
+    - Fee sanity-check — at most $111 per private class.
+    - Program is capped at $500 per year (context for the reviewer).
+
+internalNote: >
+  Budget approval, the participant being 18+, Life-Plan alignment, and the
+  annual $500 cap tracking are INTERNAL. The tool checks published fees, the
+  per-class cap, and that the content is a real educational opportunity.

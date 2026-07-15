@@ -1,0 +1,153 @@
+{
+  "id": "sample-09-transition-program-laguardia-cc",
+  "generatedAt": "2026-07-15T13:17:34.435Z",
+  "source": {
+    "file": "Sample-09---Transition-Program-LaGuardia-CC.pdf",
+    "fileSha256": "6e419332c33ac7b53fd284046334d838d32d2a6c318a8447a756c0561a74030b"
+  },
+  "category": "transition-program",
+  "categoryLabel": "Transition Program",
+  "request": {
+    "participantName": "Baruch Z.",
+    "provider": "LaGuardia Community College – Adult & Continuing Education",
+    "requestedItem": "LaGuardia Community College – Adult & Continuing Education",
+    "url": "https://www.laguardia.edu/ace/"
+  },
+  "rate": {
+    "requested": "$300 per course",
+    "found": null,
+    "verdict": "not-published",
+    "note": "The page displays no tuition, course fee, or registration cost anywhere. It references scholarships and 'Affordable Programs' but shows no dollar amount, so the form's stated $300 per course cannot be matched against any published figure."
+  },
+  "findings": [
+    {
+      "id": "published-fees",
+      "label": "Published fees",
+      "status": "needs-review",
+      "note": "No price, tuition figure, or course fee is shown anywhere on the page. There are references to registration, scholarships, and 'Affordable Programs,' but no actual amount is published, so a price cannot be confirmed from this text.",
+      "quote": null,
+      "evidenceUrl": "https://www.laguardia.edu/ace/",
+      "evidenceFile": null
+    },
+    {
+      "id": "skill-building",
+      "label": "Skill-building / employment focus",
+      "status": "met",
+      "note": "The page is explicitly oriented to career, workforce training, and job skills rather than recreation, with a top-level 'Career Skills & Workforce Training' section and body text about job training and career advancement.",
+      "quote": "Career Skills & Workforce Training",
+      "evidenceUrl": "https://www.laguardia.edu/ace/",
+      "evidenceFile": "evidence/02-targeted.png"
+    },
+    {
+      "id": "noncredit",
+      "label": "Noncredit-bearing",
+      "status": "met",
+      "note": "The program is framed entirely as Continuing Education (adult/continuing-ed), which per the criterion's guidance typically indicates noncredit. Nothing on the page states it grants degree credit.",
+      "quote": "CONTINUING EDUCATION",
+      "evidenceUrl": "https://www.laguardia.edu/ace/",
+      "evidenceFile": "evidence/03-targeted.png"
+    },
+    {
+      "id": "not-opwdd-site",
+      "label": "Not in an OPWDD-certified location",
+      "status": "met",
+      "note": "The listed venue is a CUNY community college campus, a public/community location, not an OPWDD-certified site.",
+      "quote": "CUNY LaGuardia Community College\n  31-10 Thomson Avenue\n  Long Island City, NY 11101 USA",
+      "evidenceUrl": "https://www.laguardia.edu/ace/",
+      "evidenceFile": "evidence/04-targeted.png"
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is the Transition program currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Has the individual already completed their educational program?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the program have published fees?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the program a noncredit-bearing transition program?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the coursework address the individual's valued outcome?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the coursework address skill-building and employment outcomes?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Are all staff/volunteers/trainers screened for criminal background & excluded-provider status? (letter)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the program provided in an OPWDD-certified location?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Can the program be funded by ACCES-VR, IDEA, or any other source?",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Budget approval, Life-Plan alignment, and staff background-screening (proven by a letter, not the website — flag as \"needs document\") are INTERNAL. The tool checks published fees against caps, the skill-building/noncredit nature, and that the location is not OPWDD-certified.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://www.laguardia.edu/ce/home/",
+      "capturedAt": "2026-07-15T13:17:01.631Z",
+      "label": "Provider website — LaGuardia Community College – Adult & Continuing Education",
+      "sha256": "edcfafc1584d3dac978d4e2c7ccd4244ade6005af528b0be37dc51bd1bb796ff"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/02-targeted.png",
+      "url": "https://www.laguardia.edu/ce/home/",
+      "capturedAt": "2026-07-15T13:17:29.790Z",
+      "label": "Evidence: skill-building focus",
+      "sha256": "33180fbf37e890b820a8f48b6b77da2917d8828b473c48af6f626eb77563b0f4"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/03-targeted.png",
+      "url": "https://www.laguardia.edu/ce/home/",
+      "capturedAt": "2026-07-15T13:17:30.064Z",
+      "label": "Evidence: noncredit",
+      "sha256": "bdec571f0261932ed6685dd5f90f07b0ca21feb4685eab6c7979c323dabb413c"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/04-targeted.png",
+      "url": "https://www.laguardia.edu/ce/home/",
+      "capturedAt": "2026-07-15T13:17:34.206Z",
+      "label": "Evidence: location",
+      "sha256": "0910f94b42b8b6a7bfb19fec33e77912710c8bb6c612738996d9e2cb34109496"
+    }
+  ],
+  "outcome": {
+    "signal": "clear",
+    "headline": "Website checks look clear — evidence captured for the audit file.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.624,
+    "durationMs": 69850,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is \"Transition Program Pre-approval Form\" — mapped to transition-program category.",
+    "Provider name and requestedItem are the same field on this form (\"Name of Transition Program Provider\"); no separate class/course name is given.",
+    "Provider name uses an en-dash: \"LaGuardia Community College – Adult & Continuing Education\".",
+    "Additional context on form (not requested fields): Valued outcome = \"Baruch will build vocational and workplace-readiness skills toward competitive employment.\"; Date of LP = 02/21/2026; Care Manager = Rina Weiss (CCO: Tri-County Care); Individual/Advocate signature = Baruch Z. dated 06/30/2026.",
+    "\"For office use only\" approval section is blank — neither Approved nor Not Approved is checked; Approval Date and REF # are empty (not yet processed)."
+  ]
+}

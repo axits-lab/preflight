@@ -1,0 +1,82 @@
+# Community Classes — the primary, highest-volume category.
+# Only the website-verifiable subset lives here. Everything else on the form
+# (budget approval, Life-Plan match, duplication of services, etc.) is INTERNAL
+# and is deliberately left to the human reviewer.
+category: community-class
+label: Community Class
+formTitle: Community Class Pre-approval Checklist
+summary: >
+  A subject-based class (art, dance, martial arts, cooking, etc.) that must be
+  open to the general public at a published price.
+
+criteria:
+  - id: open-to-public
+    label: Open to the broader public
+    question: >
+      Does the website show this class is open to and attended by the general
+      public — not restricted to disabled or OPWDD individuals?
+    evidenceLabel: "Evidence: open to the public"
+    howToCheck: >
+      Look for open enrollment, public class listings, a general audience, or
+      "everyone welcome" language. Absence of public enrollment is a red flag.
+
+  - id: published-fees
+    label: Published fees
+    question: Does the website publicly display a price for this class?
+    evidenceLabel: "Evidence: published fees"
+    howToCheck: >
+      Find a fees/pricing/tuition page or a price next to the class listing.
+
+  - id: identical-pricing
+    label: Identical pricing for all
+    question: >
+      Are the published fees the same for everyone (no special or segregated
+      pricing invented for OPWDD / disabled participants)?
+    evidenceLabel: "Evidence: identical pricing"
+    howToCheck: >
+      Confirm one public price applies to all. Only flag not-met if the site
+      explicitly shows separate OPWDD/disability pricing.
+
+  - id: subject-based
+    label: Subject-based class
+    question: >
+      Is this a subject-based class (art, dance, martial arts, cooking, music,
+      sport, etc.) rather than clinical, therapeutic, or academic-credit?
+    evidenceLabel: "Evidence: subject-based"
+    howToCheck: Confirm the class teaches a subject/skill open to hobbyists.
+
+  - id: no-college-credit
+    label: No college credit
+    question: Does the website indicate the class does NOT grant college credit?
+    evidenceLabel: "Evidence: no college credit"
+    howToCheck: >
+      Community/recreational classes rarely grant credit. Only mark not-met if
+      the page explicitly advertises college credit.
+
+  - id: not-clinical
+    label: Not clinical / therapy
+    question: >
+      Is the class recreational/educational rather than clinical or therapy in
+      nature (e.g. not physical therapy, not counseling)?
+    evidenceLabel: "Evidence: not clinical"
+    howToCheck: Watch for "therapy", "therapeutic", "clinical", "treatment".
+
+  - id: published-schedule
+    label: Published schedule
+    question: Does the website publish a schedule (days/times/sessions)?
+    evidenceLabel: "Evidence: published schedule"
+    howToCheck: Find a schedule, calendar, session times, or term dates.
+
+feeCheck:
+  formField: Fee per Session
+  caps:
+    - Published fee should be consistent with the "Fee per Session" on the form.
+    - >
+      Invoice guideline (context only): more than 2 sessions/day (up to 60 min
+      each) or more than 7 sessions/week at one provider requires prior approval.
+
+internalNote: >
+  Whether community classes are approved in the participant's budget, whether
+  the class maps to a Life-Plan valued outcome, whether it duplicates Medicaid
+  or Board-of-Education services, and reimbursement/W-9 status are INTERNAL —
+  they depend on records the website cannot show, and stay with the reviewer.

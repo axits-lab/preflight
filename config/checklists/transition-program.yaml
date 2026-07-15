@@ -1,0 +1,52 @@
+# Transition Program — vocational/skill programs for adults who aged out of school.
+category: transition-program
+label: Transition Program
+formTitle: Transition Program Pre-approval Checklist
+summary: >
+  A noncredit, skill-building / employment-oriented program (not in an
+  OPWDD-certified location) with published fees within the caps.
+
+criteria:
+  - id: published-fees
+    label: Published fees
+    question: Does the website publicly display a price for this program?
+    evidenceLabel: "Evidence: published fees"
+    howToCheck: Find program tuition, course fees, or registration cost.
+
+  - id: skill-building
+    label: Skill-building / employment focus
+    question: >
+      Is the program oriented to skill-building or employment outcomes
+      (vocational/continuing-education), rather than purely recreational?
+    evidenceLabel: "Evidence: skill-building focus"
+    howToCheck: Look for career, workforce, certificate, or job-skills language.
+
+  - id: noncredit
+    label: Noncredit-bearing
+    question: Does the website indicate the program is noncredit-bearing?
+    evidenceLabel: "Evidence: noncredit"
+    howToCheck: >
+      Continuing-ed / adult programs are typically noncredit. Flag if it
+      explicitly grants degree credit.
+
+  - id: not-opwdd-site
+    label: Not in an OPWDD-certified location
+    question: >
+      Is the program run at a public/community location rather than an
+      OPWDD-certified site?
+    evidenceLabel: "Evidence: location"
+    howToCheck: >
+      Confirm a college/community venue. Mark needs-review if the location is
+      unclear from the website.
+
+feeCheck:
+  formField: Fee per Course
+  caps:
+    - Fee sanity-check — at most $350 per course.
+    - Fee sanity-check — at most $800 per month.
+
+internalNote: >
+  Budget approval, Life-Plan alignment, and staff background-screening (proven
+  by a letter, not the website — flag as "needs document") are INTERNAL. The
+  tool checks published fees against caps, the skill-building/noncredit nature,
+  and that the location is not OPWDD-certified.

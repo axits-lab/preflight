@@ -1,0 +1,145 @@
+{
+  "id": "sample-10-appeal-gracie-barra-jiu-jitsu",
+  "generatedAt": "2026-07-15T13:18:47.157Z",
+  "source": {
+    "file": "Sample-10---Appeal-Gracie-Barra-Jiu-Jitsu.pdf",
+    "fileSha256": "341cfe393a56f304c362b947638c4e05f56088cc232f9e5cc953d85f7092e72d"
+  },
+  "category": "appeal",
+  "categoryLabel": "Appeal",
+  "request": {
+    "participantName": "Yosef B.",
+    "provider": "Gracie Barra",
+    "requestedItem": "Adult Group Jiu Jitsu",
+    "url": "https://graciebarra.com"
+  },
+  "rate": {
+    "requested": "$30 per session",
+    "found": null,
+    "verdict": "not-published",
+    "note": "No price of any kind appears anywhere on the page. The only fee-adjacent language is 'Book Your Free Class' (a free trial offer), not a published per-session rate. The form's stated $30 per session cannot be matched or refuted against the site — this directly reflects the denial reason."
+  },
+  "findings": [
+    {
+      "id": "open-to-public",
+      "label": "Open to the broader public",
+      "status": "met",
+      "note": "The page repeatedly frames the class as open to the general public with open enrollment ('Book Your Free Class', getting started 'is easy') and explicitly universal audience language. No restriction to disabled/OPWDD individuals appears.",
+      "quote": "JIU-JITSU FOR EVERYONE®",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/02-targeted.png"
+    },
+    {
+      "id": "published-fees",
+      "label": "Published fees",
+      "status": "needs-review",
+      "note": "No price for the adult group Jiu-Jitsu class (or any class) is displayed on this page. Only a 'Book Your Free Class' trial offer is present, which is not a published fee. This supports the denial reason that published fees could not be verified on the site — the fee is likely on a per-school/'Find a School' page not captured here, so a human should check the local school page.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "identical-pricing",
+      "label": "Identical pricing for all",
+      "status": "needs-review",
+      "note": "Because no pricing is shown at all, it cannot be confirmed that one public price applies to everyone. There is also no sign of separate OPWDD/disability pricing, so nothing contradicts identical pricing either.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "subject-based",
+      "label": "Subject-based class",
+      "status": "met",
+      "note": "The class is Brazilian Jiu-Jitsu, a martial art / sport open to hobbyists of all ages and body types — clearly a subject-based recreational skill, not clinical or academic-credit.",
+      "quote": "Brazilian Jiu-Jitsu (BJJ), often called the “Gentle Art,” is a martial art rooted in leverage, technique, and strategy over brute strength.",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/03-targeted.png"
+    },
+    {
+      "id": "no-college-credit",
+      "label": "No college credit",
+      "status": "needs-review",
+      "note": "The page never mentions college credit either way. It reads as a recreational martial arts academy, but there is no explicit line stating the class does not grant credit, so this cannot be marked met from the text alone. Nothing advertises credit, so it is not not-met.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "not-clinical",
+      "label": "Not clinical / therapy",
+      "status": "met",
+      "note": "The class is described purely as recreational/educational martial arts training (self-defence, fitness, discipline). No therapy, therapeutic, clinical, or treatment language appears anywhere on the page.",
+      "quote": "Through structured training, students develop not only self-defence skills but also confidence, resilience, and lifelong fitness.",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/04-targeted.png"
+    },
+    {
+      "id": "published-schedule",
+      "label": "Published schedule",
+      "status": "needs-review",
+      "note": "No days, times, session times, calendar, or term dates are published on this page. Class categories are listed (GB1 Fundamentals, GB2 Advanced, etc.) but with no schedule. A specific school's schedule would likely be on its 'Find a School'/'Book a Class' page, which is not shown here.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [],
+  "internalNote": "The appeal decision itself is INTERNAL. The tool re-gathers website evidence for the Community Class criteria, framed against the stated denial reason, and highlights what specifically supports or refutes that reason so the reviewer can decide the appeal.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:18:02.993Z",
+      "label": "Provider website — Gracie Barra",
+      "sha256": "c344d602739d89c2db2a3fe0ce34fa93445528509f18ad2f48a6a9f3c3f6fc9f"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/02-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:18:38.463Z",
+      "label": "Evidence: open to the public",
+      "sha256": "c4e8a176341c5b7a8e0fdf15f63d97d1f73c1b5ca55eeb881d812fd82eb86066"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/03-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:18:42.708Z",
+      "label": "Evidence: subject-based",
+      "sha256": "ba12cdd3db6044f50c3745a40d5cd9cfc4ea30dbff0e758ba9ce9e84cbfad23d"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/04-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:18:46.949Z",
+      "label": "Evidence: not clinical",
+      "sha256": "60b29927fec5026b9b7f66ef89240c5fd3d4fae0e1653103b5bdcef3678435d6"
+    }
+  ],
+  "outcome": {
+    "signal": "clear",
+    "headline": "Website checks look clear — evidence captured for the audit file.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.5152,
+    "durationMs": 72720,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is \"Pre-Approval Appeals Form\" with subject line \"Appeal\" — unambiguous appeal category.",
+    "The form contains no YES/NO checklist questions, so checklistAnswers is empty.",
+    "The only checkboxes are the 'For office use only' Approval section (Approved / Not Approved); both are unchecked, and the associated Date and REF # fields are blank.",
+    "Class Name field ('Adult Group Jiu Jitsu') used as requestedItem; Subject Area/Skill is 'Martial Arts (Brazilian Jiu Jitsu)'.",
+    "Fee stated verbatim as '$30 per session' under label 'Fee per Session'; Duration per Session is 60 minutes.",
+    "Additional dates present: Date of Denial 05/20/2026, Date of LP associated with Valued Outcome 02/09/2026, Date of Signature 06/30/2026.",
+    "Signature of Individual/Advocate is 'Yosef B.' (self-signed)."
+  ]
+}

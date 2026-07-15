@@ -1,0 +1,216 @@
+{
+  "id": "sample-02-community-class-gracie-barra-jiu-jitsu",
+  "generatedAt": "2026-07-15T13:12:09.220Z",
+  "source": {
+    "file": "Sample-02---Community-Class-Gracie-Barra-Jiu-Jitsu.pdf",
+    "fileSha256": "f9beb1b2adb19965f403d6d527d55f46339bcd05861ea0842c47c7e9191bb764"
+  },
+  "category": "community-class",
+  "categoryLabel": "Community Class",
+  "request": {
+    "participantName": "Yosef B.",
+    "provider": "Gracie Barra",
+    "requestedItem": "Adult Group Jiu Jitsu",
+    "url": "https://graciebarra.com"
+  },
+  "rate": {
+    "requested": "$30 per session",
+    "found": null,
+    "verdict": "not-published",
+    "note": "No price of any kind appears anywhere in the page text. The site only offers a 'Book Your Free Class' call-to-action; the $30/session form fee cannot be confirmed or contradicted from this page."
+  },
+  "findings": [
+    {
+      "id": "open-to-public",
+      "label": "Open to the broader public",
+      "status": "met",
+      "note": "The site is framed as broadly open to the general public — 'Jiu-Jitsu for Everyone', empowering individuals of all ages and body types, with a public 'Book Your Free Class' invitation. No restriction to disabled/OPWDD individuals; nothing indicates a segregated or closed audience.",
+      "quote": "JIU-JITSU FOR EVERYONE®",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/02-targeted.png"
+    },
+    {
+      "id": "published-fees",
+      "label": "Published fees",
+      "status": "needs-review",
+      "note": "No fee, tuition, or price for the adult group class (or any class) is displayed anywhere in the page text. Only a free-trial CTA is shown.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "identical-pricing",
+      "label": "Identical pricing for all",
+      "status": "needs-review",
+      "note": "No pricing is shown at all, so it cannot be confirmed that a single public price applies to everyone. There is also no evidence of separate OPWDD/disability pricing, so it is not contradicted either.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "subject-based",
+      "label": "Subject-based class",
+      "status": "met",
+      "note": "This is a martial-arts (Brazilian Jiu-Jitsu) skill class open to hobbyists of all levels — clearly a subject-based class, not clinical or academic-credit.",
+      "quote": "Brazilian Jiu-Jitsu (BJJ), often called the “Gentle Art,” is a martial art rooted in leverage, technique, and strategy over brute strength.",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/03-targeted.png"
+    },
+    {
+      "id": "no-college-credit",
+      "label": "No college credit",
+      "status": "needs-review",
+      "note": "The page contains no mention of college credit in either direction. It reads as a recreational martial-arts academy, which strongly implies no credit, but there is no explicit statement to cite. Nothing advertises college credit, so it is not contradicted.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    },
+    {
+      "id": "not-clinical",
+      "label": "Not clinical / therapy",
+      "status": "met",
+      "note": "The class is presented as recreational/educational — self-defence, fitness, discipline, and personal growth — with no therapy, therapeutic, clinical, or treatment language anywhere on the page.",
+      "quote": "Through structured training, students develop not only self-defence skills but also confidence, resilience, and lifelong fitness.",
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": "evidence/04-targeted.png"
+    },
+    {
+      "id": "published-schedule",
+      "label": "Published schedule",
+      "status": "needs-review",
+      "note": "No schedule, class times, days, or session/term dates appear in the page text. There are 'Book a Class' / 'Book Your Free Class' links but no published days or times on this page.",
+      "quote": null,
+      "evidenceUrl": "https://graciebarra.com",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Are community classes currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class provide opportunity for community inclusion?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class accommodate the individual's health and/or safety needs?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class increase independence or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class provided exclusively for the benefit of the participant?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class open to and attended by the broader public?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class have published fees? (attach link / advertised flyer)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Are the fees identical for both OPWDD and non-OPWDD individuals?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class subject based? (Art, Dance, Martial Arts, Cooking)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class provide college credits?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class clinical in nature? (therapy)",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class given in a setting accessed only by people with Developmental Disabilities?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class run by OPWDD or a provider-agency staff acting in their official capacities?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class located on grounds where OPWDD services are normally provided?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Does the class duplicate any Medicaid state plan or HCBS waiver services (or entity that delivers such)?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Does the class duplicate services given through Board of Education for school-aged children?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is there a published schedule of the class? (please attach)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class being reimbursed directly? (if yes, attach a W9)",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Whether community classes are approved in the participant's budget, whether the class maps to a Life-Plan valued outcome, whether it duplicates Medicaid or Board-of-Education services, and reimbursement/W-9 status are INTERNAL — they depend on records the website cannot show, and stay with the reviewer.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:11:16.980Z",
+      "label": "Provider website — Gracie Barra",
+      "sha256": "b49bae1089e05373005ddfb8607825395f088e8d1dca8b01dd5b4ad300f4d048"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/02-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:12:00.617Z",
+      "label": "Evidence: open to the public",
+      "sha256": "93e0880fde09c23d2cdf23a44dbabe31e741a7863d1ff4febc7bc4b7bea7f99f"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/03-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:12:04.865Z",
+      "label": "Evidence: subject-based",
+      "sha256": "7fdb967458b17c22072e7214cc5493b72c56948c627020632a9b01d2c757f10b"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/04-targeted.png",
+      "url": "https://graciebarra.com/",
+      "capturedAt": "2026-07-15T13:12:09.039Z",
+      "label": "Evidence: not clinical",
+      "sha256": "a71d170f6da759c81b03d057cbe0693540b866372116a67e9182a4c97acc2f2d"
+    }
+  ],
+  "outcome": {
+    "signal": "clear",
+    "headline": "Website checks look clear — evidence captured for the audit file.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.5736,
+    "durationMs": 90105,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is 'Community Class Pre-approval Checklist' under 'Self-Direction (OPWDD) · Pre-Approval' — category is unambiguous.",
+    "Class Name is 'Adult Group Jiu Jitsu'; Subject Area/Skill is separately listed as 'Martial Arts (Brazilian Jiu Jitsu)'. Used the Class Name as requestedItem.",
+    "All 18 YES/NO checklist questions had a clearly checked box.",
+    "Office-use Approval section (Approved / Not Approved) is blank — no determination recorded. Not an Appeal form, so denialReason is null.",
+    "Duration per Session ('60 minutes'), Valued Outcome narrative, LP date (02/09/2026), and signature date (06/30/2026) are present on the form but have no dedicated output field."
+  ]
+}

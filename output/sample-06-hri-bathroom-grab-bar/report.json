@@ -1,0 +1,128 @@
+{
+  "id": "sample-06-hri-bathroom-grab-bar",
+  "generatedAt": "2026-07-15T13:14:43.624Z",
+  "source": {
+    "file": "Sample-06---HRI-Bathroom-Grab-Bar.pdf",
+    "fileSha256": "aad286129fcc792de513e51d67eea420e6b34ea891802f7ad0176bc4798e2eca"
+  },
+  "category": "hri",
+  "categoryLabel": "Household Related Items (HRI)",
+  "request": {
+    "participantName": "David F.",
+    "provider": null,
+    "requestedItem": "Bathroom safety grab bar (wall-mounted)",
+    "url": "https://www.amazon.com/dp/B0009X3S6C"
+  },
+  "rate": {
+    "requested": null,
+    "found": null,
+    "verdict": "not-published",
+    "note": "The page returned only an Amazon \"Continue shopping\" interstitial with no product listing and no price, so there is nothing to compare against the form (which also states no fee)."
+  },
+  "findings": [
+    {
+      "id": "item-exists-priced",
+      "label": "Item exists with a visible price",
+      "status": "needs-review",
+      "note": "The captured page is an Amazon error/redirect interstitial (\"Click the button below to continue shopping\") — no product title, description, or price loaded. Cannot confirm the item exists or is priced from this page.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B0009X3S6C",
+      "evidenceFile": null
+    },
+    {
+      "id": "not-excluded",
+      "label": "Not on the exclusion list",
+      "status": "needs-review",
+      "note": "The page contains no product information, so the item cannot be classified or checked against the IDGS/HRI exclusion list from the page text alone. (Note: per rules I did not use outside knowledge about what the item is.)",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B0009X3S6C",
+      "evidenceFile": null,
+      "critical": true
+    },
+    {
+      "id": "safety-features",
+      "label": "Safety features supported",
+      "status": "needs-review",
+      "note": "The form lists no safety features to match, and the page shows no product features regardless. Not applicable — needs human review.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B0009X3S6C",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is Household-Related Items approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the individual over 18?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item related to a need or goal identified in the Life Plan?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Will the item increase independence, or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the item increase safety of the participant in their home environment?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item exclusively needed for the participant?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the item increase the participant's health and safety?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the individual live in their own home? (for Household support only)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Was the same item bought already in this budget year?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Can the item be funded through other sources?",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Budget approval, the participant being 18+, living in their own home, Life-Plan alignment, and whether the item can be funded by another source are INTERNAL. The tool verifies the item exists at a price, screens it against the exclusion list, and checks stated safety features against the product page.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://www.amazon.com/dp/B0009X3S6C",
+      "capturedAt": "2026-07-15T13:14:27.924Z",
+      "label": "Provider website — https://www.amazon.com/dp/B0009X3S6C",
+      "sha256": "68eaada9bd878371bc769ed8c42915a9a79c919c650372c0c4254b76e9409c37"
+    }
+  ],
+  "outcome": {
+    "signal": "cannot-verify",
+    "headline": "Could not verify the key facts from the website — reviewer follow-up needed.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.4359,
+    "durationMs": 40784,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is 'Household Related Items Pre-Approval Form' → category hri, high confidence.",
+    "No fee/rate/price field exists on this HRI form; statedFee and feeFieldLabel set to null.",
+    "No provider field on this form (item is a physical product purchased via the linked Amazon page); provider set to null.",
+    "Item link is provided verbatim; note says '*not limited to this specific model'.",
+    "'For office use only' Approval section is blank (neither Approved nor Not Approved checked; Approval Date and REF # empty).",
+    "Care Manager: Rina Weiss, CCO Tri-County Care; attestation box checked; signed and dated 06/30/2026.",
+    "Individual/Advocate signature: David F., dated 06/30/2026.",
+    "Date of the LP associated with the Valued Outcome: 05/06/2026."
+  ]
+}

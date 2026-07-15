@@ -1,0 +1,37 @@
+# OTPS (Other Than Personal Services) — miscellaneous goods/services.
+# Has its own exclusion list; $3,000/year cap.
+category: otps
+label: OTPS (Other Than Personal Services)
+formTitle: OTPS Justification Form
+summary: >
+  A miscellaneous good/service from a product link, with a visible price, that
+  is not on the OTPS exclusion list.
+
+criteria:
+  - id: item-exists-priced
+    label: Item exists with a visible price
+    question: Does the linked page show this item exists and display a price?
+    evidenceLabel: "Evidence: item and price"
+    howToCheck: Confirm the page loads, matches the item, and shows a price.
+
+  - id: not-excluded
+    label: Not on the OTPS exclusion list
+    critical: true
+    question: >
+      Is the item plausibly NOT on the OTPS exclusion list? The OTPS exclusion
+      list includes: cable TV; common household supplies; rental cars; legal
+      fees; co-pays; and experimental therapies.
+    evidenceLabel: "Evidence: item category"
+    howToCheck: >
+      Classify the product. If it is clearly a common household supply, cable
+      TV, a rental car, legal fees, a co-pay, or an experimental therapy, mark
+      NOT-MET and flag it for the reviewer.
+
+feeCheck:
+  formField: Price
+  caps:
+    - Cap context — $3,000 per budget year.
+
+internalNote: >
+  Budget approval and Life-Plan alignment are INTERNAL. The tool verifies the
+  item exists at a price and screens it against the OTPS exclusion list.

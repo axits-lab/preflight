@@ -1,0 +1,240 @@
+{
+  "id": "sample-01-community-class-gallopnyc",
+  "generatedAt": "2026-07-15T13:10:39.114Z",
+  "source": {
+    "file": "Sample-01---Community-Class-GallopNYC.pdf",
+    "fileSha256": "461a32947d98bea17614190093a2a4054f9cb9b6f54b261418dc81fb5d922128"
+  },
+  "category": "community-class",
+  "categoryLabel": "Community Class",
+  "request": {
+    "participantName": "Aaron M.",
+    "provider": "GallopNYC",
+    "requestedItem": "Recreational Group Riding",
+    "url": "https://gallopnyc.org/recreational-riding"
+  },
+  "rate": {
+    "requested": "$80 per 30-minute session",
+    "found": "30-Minute Group - $80",
+    "verdict": "matches",
+    "note": "The form states $80 per 30-minute session (Fee per Session). The page lists \"30-Minute Group - $80\" under Group Classes. Amount ($80) and period (30-minute session) align exactly with the requested Recreational Group Riding item."
+  },
+  "findings": [
+    {
+      "id": "open-to-public",
+      "label": "Open to the broader public",
+      "status": "met",
+      "note": "The page explicitly states public riding lessons are offered to children and adults of all skill levels, indicating the recreational riding is open to the general public and not restricted to disabled/OPWDD individuals (that restriction applies to the separate therapeutic program).",
+      "quote": "However, we offer a limited number of riding lessons to the public. Our lessons are available for children and adults of all skill levels and experience.",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/02-targeted.png"
+    },
+    {
+      "id": "published-fees",
+      "label": "Published fees",
+      "status": "met",
+      "note": "A public price for the group riding class is displayed on the page under Group Classes.",
+      "quote": "30-Minute Group - $80",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/03-targeted.png"
+    },
+    {
+      "id": "identical-pricing",
+      "label": "Identical pricing for all",
+      "status": "met",
+      "note": "The page shows a single public pricing list for recreational Group and Private classes. No separate OPWDD/disability pricing is shown for these lessons; the disability program is handled via tuition scholarships, not a segregated price for the same class.",
+      "quote": "30-Minute Group - $80",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/04-targeted.png"
+    },
+    {
+      "id": "subject-based",
+      "label": "Subject-based class",
+      "status": "met",
+      "note": "The class teaches horseback riding \u2014 a sport/skill open to hobbyists of all levels \u2014 at an outdoor riding facility, not a clinical or academic subject.",
+      "quote": "GallopNYC\u2019s Sunrise Stables is an outdoor horseback riding facility with a large riding arena, stables, grazing paddocks and a round pen.",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/05-targeted.png"
+    },
+    {
+      "id": "no-college-credit",
+      "label": "No college credit",
+      "status": "met",
+      "note": "This is a recreational public riding lesson; the page describes it purely as horse education/riding lessons and nowhere advertises college credit. No contradicting language present.",
+      "quote": "We offer limited public riding lessons, including private and group lessons, and events as part of our horse education programs.",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/06-targeted.png"
+    },
+    {
+      "id": "not-clinical",
+      "label": "Not clinical / therapy",
+      "status": "met",
+      "note": "The requested item is the public recreational riding lesson, which the page distinguishes from the org's therapeutic riding program for people with disabilities. The recreational public lessons are described as riding lessons/horse education, not therapy or treatment.",
+      "quote": "However, we offer a limited number of riding lessons to the public. Our lessons are available for children and adults of all skill levels and experience.",
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": "evidence/07-targeted.png"
+    },
+    {
+      "id": "published-schedule",
+      "label": "Published schedule",
+      "status": "needs-review",
+      "note": "The page lists session durations (30/45/60 minutes) and mentions a semester-based program, but publishes no actual schedule \u2014 no days, times, calendar, or term dates for the group riding sessions.",
+      "quote": null,
+      "evidenceUrl": "https://gallopnyc.org/recreational-riding",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Are community classes currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class provide opportunity for community inclusion?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class accommodate the individual's health and/or safety needs?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class increase independence or substitute for human assistance?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class provided exclusively for the benefit of the participant?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class open to and attended by the broader public?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class have published fees? (attach link / advertised flyer)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Are the fees identical for both OPWDD and non-OPWDD individuals?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class subject based? (Art, Dance, Martial Arts, Cooking)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the class provide college credits?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class clinical in nature? (therapy)",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class given in a setting accessed only by people with Developmental Disabilities?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class run by OPWDD or a provider-agency staff acting in their official capacities?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is the class located on grounds where OPWDD services are normally provided?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Does the class duplicate any Medicaid state plan or HCBS waiver services (or entity that delivers such)?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Does the class duplicate services given through Board of Education for school-aged children?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is there a published schedule of the class? (please attach)",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the class being reimbursed directly? (if yes, attach a W9)",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Whether community classes are approved in the participant's budget, whether the class maps to a Life-Plan valued outcome, whether it duplicates Medicaid or Board-of-Education services, and reimbursement/W-9 status are INTERNAL \u2014 they depend on records the website cannot show, and stay with the reviewer.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:09:13.215Z",
+      "label": "Provider website \u2014 GallopNYC",
+      "sha256": "0aafec6baba8f2173a7402a73a9f632bc96db862553e7d17fca957e6f968e2ce"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/02-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:26.133Z",
+      "label": "Evidence: open to the public",
+      "sha256": "779543db3257226fcdfdfb4c2451dcef21a546827e9412fd954c82d6c2b973c7"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/03-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:26.432Z",
+      "label": "Evidence: published fees",
+      "sha256": "b238bd3d76989f63eb3e9fe450cf32272848aacbe66a0417ae56300f860710a3"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/04-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:26.600Z",
+      "label": "Evidence: identical pricing",
+      "sha256": "a97ba9e1b437805d369c870e7ca68f3bdfd27de2a607fcb57a63dcbb90f4a3e4"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/05-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:30.713Z",
+      "label": "Evidence: subject-based",
+      "sha256": "c3d5cb9f05015492cd91daf65fb6f36037de2ea5367215298bfa83cb86fc3e0e"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/06-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:34.830Z",
+      "label": "Evidence: no college credit",
+      "sha256": "cf1c7f29d457269343a14c758cee783a927e1ea19e5a682cd1d3a61bf607699e"
+    },
+    {
+      "kind": "targeted",
+      "file": "evidence/07-targeted.png",
+      "url": "https://gallopnyc.org/recreational-riding",
+      "capturedAt": "2026-07-15T13:10:38.973Z",
+      "label": "Evidence: not clinical",
+      "sha256": "b891d13d20b71b00737e02fb283905f8bc33ed04945c2c14b91bb4e4886329e1"
+    }
+  ],
+  "outcome": {
+    "signal": "clear",
+    "headline": "Website checks look clear \u2014 evidence captured for the audit file.",
+    "flags": []
+  },
+  "telemetry": {
+    "costUsd": 0.4096,
+    "durationMs": 120119,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title confirms category: 'Community Class Pre-approval Checklist' under NY Self-Direction (OPWDD).",
+    "Subject Area/Skill listed as 'Recreational Horseback Riding'; Class Name (used as requestedItem) is 'Recreational Group Riding'.",
+    "Valued outcome narrative (LP Section 1): 'Aaron will build confidence and community engagement through structured recreational activities in an integrated, public setting.' Date of LP: 03/14/2026.",
+    "Individual/Advocate signature: 'Aaron M.', Date of Signature 06/30/2026.",
+    "For office use only section (Approved / Not Approved) is blank \u2014 no determination checked, no Approval Date or REF # filled in.",
+    "denialReason is null because this is a Community Class form, not an Appeal form.",
+    "All 18 YES/NO checklist questions had a clearly checked box; none ambiguous."
+  ]
+}

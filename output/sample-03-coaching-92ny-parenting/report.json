@@ -1,0 +1,92 @@
+{
+  "id": "sample-03-coaching-92ny-parenting",
+  "generatedAt": "2026-07-15T13:12:51.626Z",
+  "source": {
+    "file": "Sample-03---Coaching-92NY-Parenting.pdf",
+    "fileSha256": "4b067643969dca6d6047f664f97e5a0efab9c78ef2063c1ba23fbe5422207ff3"
+  },
+  "category": "coaching",
+  "categoryLabel": "Coaching",
+  "request": {
+    "participantName": "Chaim D.",
+    "provider": "92NY – Parenting & Family Center",
+    "requestedItem": "92NY – Parenting & Family Center",
+    "url": "https://www.92ny.org/parenting-and-family"
+  },
+  "rate": {
+    "requested": "$50 (Fee per Class); $400 (Fee per Course)",
+    "found": null,
+    "verdict": "not-published",
+    "note": "The page is a 'Page Not Found' 404 error and displays no course price, tuition, or registration fee. No amount is visible to compare against the stated $50/class or $400/course fee."
+  },
+  "findings": [
+    {
+      "id": "published-fees",
+      "label": "Published fees",
+      "status": "needs-review",
+      "note": "The page is a 404 'Page Not Found' error. It shows navigation links and contact info but no course price, tuition, or registration fee. The fee cannot be confirmed from this page.",
+      "quote": null,
+      "evidenceUrl": "https://www.92ny.org/parenting-and-family",
+      "evidenceFile": null
+    },
+    {
+      "id": "educational-opportunity",
+      "label": "Genuine educational opportunity",
+      "status": "needs-review",
+      "note": "The page is a 404 'Page Not Found' error with only site navigation and footer links (e.g. 'Center for Children and Family'). It shows no curriculum, learning outcomes, or instructor-led sessions, so a genuine educational/coaching opportunity cannot be confirmed. It is not contradicted either — no exclusion content is present.",
+      "quote": null,
+      "evidenceUrl": "https://www.92ny.org/parenting-and-family",
+      "evidenceFile": null
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is coaching education currently approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the individual over 18?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Does the coaching address the individual's goals being worked on in the LP?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Can the coaching program be funded by other public programs?",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Budget approval, the participant being 18+, Life-Plan alignment, and the annual $500 cap tracking are INTERNAL. The tool checks published fees, the per-class cap, and that the content is a real educational opportunity.\n",
+  "evidence": [
+    {
+      "kind": "full-page",
+      "file": "evidence/01-full-page.png",
+      "url": "https://www.92ny.org/parenting-and-family",
+      "capturedAt": "2026-07-15T13:12:40.283Z",
+      "label": "Provider website — 92NY – Parenting & Family Center",
+      "sha256": "5395d68f990f9dfe8a92ecbd85bb8be8c97ca1cce0f2ffa5c407e6734bce35ed"
+    }
+  ],
+  "outcome": {
+    "signal": "cannot-verify",
+    "headline": "Could not verify the key facts from the website — reviewer follow-up needed.",
+    "flags": [
+      "Rate not published on the site"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.5749,
+    "durationMs": 42405,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is 'Coaching for Parents/Spouse Pre-approval Form' under 'Self-Direction (OPWDD) · Pre-Approval' — mapped to category 'coaching'.",
+    "The form has TWO fee fields: 'Fee per Class' ($50) and 'Fee per Course' ($400). Both captured in statedFee with their labels; feeFieldLabel lists both.",
+    "The provider name ('92NY – Parenting & Family Center') is used as requestedItem since the form is for a coaching provider/program and no distinct class/course name is separately given.",
+    "Participant name is given only as 'Chaim D.' (partial/initial only) — extracted verbatim.",
+    "'For office use only' section is blank: no Approval Date, no REF #, and neither 'Approved' nor 'Not Approved' is checked.",
+    "denialReason is null — not applicable (this is a Coaching form, not an Appeal form)."
+  ]
+}

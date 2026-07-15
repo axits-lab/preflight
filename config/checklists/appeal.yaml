@@ -1,0 +1,24 @@
+# Pre-Approval Appeals — submitted after a denial.
+# Re-runs the Community Classes website checks, framed against the stated
+# denial reason, and surfaces evidence that supports or refutes that reason.
+category: appeal
+label: Appeal
+formTitle: Pre-Approval Appeals Form
+summary: >
+  A re-examination of a denied request. Re-runs the Community Class website
+  checks and specifically weighs evidence for and against the denial reason.
+reuseCriteriaFrom: community-class
+
+# criteria are inherited from community-class via reuseCriteriaFrom.
+criteria: []
+
+feeCheck:
+  formField: Fee per Session
+  caps:
+    - Re-verify the published fee against the form's stated fee.
+
+internalNote: >
+  The appeal decision itself is INTERNAL. The tool re-gathers website evidence
+  for the Community Class criteria, framed against the stated denial reason,
+  and highlights what specifically supports or refutes that reason so the
+  reviewer can decide the appeal.

@@ -1,0 +1,100 @@
+{
+  "id": "sample-08-otps-weighted-blanket",
+  "generatedAt": "2026-07-15T13:16:24.585Z",
+  "source": {
+    "file": "Sample-08---OTPS-Weighted-Blanket.pdf",
+    "fileSha256": "cbfb80cec98216eb8f3957a9279632918435cd9d1a7f0f4101f45b23f73754c9"
+  },
+  "category": "otps",
+  "categoryLabel": "OTPS (Other Than Personal Services)",
+  "request": {
+    "participantName": "Shira L.",
+    "provider": null,
+    "requestedItem": "Weighted blanket (therapeutic)",
+    "url": "https://www.amazon.com/dp/B075YQXZLK"
+  },
+  "rate": {
+    "requested": null,
+    "found": null,
+    "verdict": "not-published",
+    "note": "The provider website could not be loaded (HTTP 404), so no page text or price is available to compare against. The form also states no fee."
+  },
+  "findings": [
+    {
+      "id": "item-exists-priced",
+      "label": "Item exists with a visible price",
+      "status": "needs-review",
+      "note": "The linked page returned HTTP 404 and could not be loaded, so there is no page text confirming the item exists or showing a price. A reviewer must manually verify the item and its price.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B075YQXZLK",
+      "evidenceFile": null
+    },
+    {
+      "id": "not-excluded",
+      "label": "Not on the OTPS exclusion list",
+      "status": "needs-review",
+      "note": "The page was unreachable (HTTP 404), so the product cannot be classified from page text to determine whether it falls on the OTPS exclusion list. A reviewer must classify the item manually.",
+      "quote": null,
+      "evidenceUrl": "https://www.amazon.com/dp/B075YQXZLK",
+      "evidenceFile": null,
+      "critical": true
+    }
+  ],
+  "internalItems": [
+    {
+      "question": "Is 'Other goods & services that increase independence' approved in the budget?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Is 'Other goods & services that increase health and safety' approved in the budget?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item related to a need or goal identified in the Life Plan?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Will the item increase the independence and/or health and safety of the individual?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item exclusively needed for the participant?",
+      "applicantAnswer": "yes"
+    },
+    {
+      "question": "Is the item on the OTPS exclusion list? (see guidelines)",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Can the item be funded through other sources?",
+      "applicantAnswer": "no"
+    },
+    {
+      "question": "Was the same item bought already in this budget year?",
+      "applicantAnswer": "no"
+    }
+  ],
+  "internalNote": "Budget approval and Life-Plan alignment are INTERNAL. The tool verifies the item exists at a price and screens it against the OTPS exclusion list.\n",
+  "evidence": [],
+  "outcome": {
+    "signal": "cannot-verify",
+    "headline": "The provider website could not be loaded — no website evidence gathered.",
+    "flags": [
+      "Rate not published on the site",
+      "Provider website was unreachable"
+    ]
+  },
+  "telemetry": {
+    "costUsd": 0.6172,
+    "durationMs": 47317,
+    "claudeCalls": 2
+  },
+  "reviewerNotes": [],
+  "extractionNotes": [
+    "Form title is 'Other Than Personal Services (OTPS) Pre-Approval Form', matched to the otps category.",
+    "This OTPS form has no fee/price/rate field, so statedFee and feeFieldLabel are null. The 'Budget Line Requesting' value is 'Other goods & services related to health and safety'.",
+    "No provider/vendor field on the form; only an item link to Amazon is given (marked '*not limited to this model'), so provider is null.",
+    "The 'For office use only' Approval section is blank — neither Approved nor Not Approved is checked, and Date/REF # are empty.",
+    "Additional context captured on form (not mapped to output fields): Justification 'A weighted blanket helps Shira with sensory regulation and sleep, supporting her health and safety at home.'; Valued Outcome 'Shira will improve sleep and self-regulation to participate more fully in daily activities.'; LP date 03/11/2026; Care Manager Rina Weiss (Care Design NY) attested item cannot be funded through another source."
+  ]
+}
